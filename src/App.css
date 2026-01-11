@@ -1,0 +1,11 @@
+.app {
+  text-align: center;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+.app-title {
+  margin-left: 30px;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
